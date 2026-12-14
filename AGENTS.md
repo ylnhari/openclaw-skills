@@ -1,5 +1,7 @@
 # OpenClaw Skills project instructions
 
+**Agent work split:** Codex CLI and Antigravity do the building, split by task complexity; Claude plans and reviews; any subagent or session starts on Sonnet and moves to Opus only for a complex task.
+
 This repository distributes public, installable OpenClaw skill bundles. Everything under `skills/<slug>/` may ship to end users through ClawHub.
 
 - Keep each skill self-contained, portable, and free of private paths, account names, credentials, machine-local configuration, and unpublished material.
